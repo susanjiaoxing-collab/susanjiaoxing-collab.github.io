@@ -28,7 +28,13 @@ if (!response.ok) {
   throw new Error(`Static render failed with HTTP ${response.status}`);
 }
 
-const html = await response.text();
+const localFontPrefix = `${sourceRoot.replaceAll("\\", "/")}/.vinext/fonts/`;
+const html = (await response.text())
+  .replaceAll(localFontPrefix, "/assets/_vinext_fonts/")
+  .replace(
+    "</head>",
+    '<link rel="icon" href="/favicon.svg" type="image/svg+xml"/></head>',
+  );
 
 await mkdir(repoRoot, { recursive: true });
 await cp(publicRoot, repoRoot, { recursive: true, force: true });
