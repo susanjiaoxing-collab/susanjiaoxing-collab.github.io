@@ -11,7 +11,7 @@
     "name": "rolldown-runtime"
   },
   "app/works-carousel.tsx": {
-    "file": "assets/works-carousel-D4icZCZs.js",
+    "file": "assets/works-carousel-BpG7KVsQ.js",
     "name": "works-carousel",
     "src": "app/works-carousel.tsx",
     "isDynamicEntry": true,
@@ -21,7 +21,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "assets/layout-segment-context-BmDLo49D.js",
+    "file": "assets/layout-segment-context-CDBIQ9_e.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -32,7 +32,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "assets/index-BXGzNb6d.js",
+    "file": "assets/index-BSDcVxXz.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
